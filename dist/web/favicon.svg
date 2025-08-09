@@ -1,0 +1,17 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Professional CP monogram favicon -->
+  <rect width="32" height="32" rx="8" fill="url(#gradient)"/>
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Letter C -->
+  <path d="M12 8C9.79086 8 8 9.79086 8 12V20C8 22.2091 9.79086 24 12 24H14V21H12C11.4477 21 11 20.5523 11 20V12C11 11.4477 11.4477 11 12 11H14V8H12Z" fill="white"/>
+  
+  <!-- Letter P -->
+  <path d="M17 8V24H20V17H22C24.2091 17 26 15.2091 26 13V12C26 9.79086 24.2091 8 22 8H17ZM20 11H22C22.5523 11 23 11.4477 23 12V13C23 13.5523 22.5523 14 22 14H20V11Z" fill="white"/>
+</svg>
