@@ -17,14 +17,10 @@ import { MacOSSequoiaLogin } from "@/components/macos/macos-sequoia-login";
 import { MacOSSequoiaLoading } from "@/components/macos/macos-sequoia-loading";
 import { MacOSSequoiaDesktop } from "@/components/macos/macos-sequoia-desktop";
 
-type AppState = 'login' | 'loading' | 'desktop';
+type AppState = 'loading' | 'desktop';
 
 export default function Home() {
-  const [appState, setAppState] = useState<AppState>('login');
-
-  const handleLogin = () => {
-    setAppState('loading');
-  };
+  const [appState, setAppState] = useState<AppState>('loading');
 
   const handleLoadingComplete = () => {
     setAppState('desktop');
@@ -32,9 +28,6 @@ export default function Home() {
 
   return (
     <main className="min-h-screen">
-      {appState === 'login' && (
-        <MacOSSequoiaLogin onLogin={handleLogin} />
-      )}
       {appState === 'loading' && (
         <MacOSSequoiaLoading onLoadingComplete={handleLoadingComplete} />
       )}
