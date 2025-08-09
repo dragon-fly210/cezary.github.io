@@ -119,7 +119,7 @@ export function MacOSTerminal() {
       "Contact Information:",
       "",
       "📧 Email: ch.bar0210@gmail.com",
-      "💼 LinkedIn: linkedin.com/in/cezart-powala-05a71b376",
+      "💼 LinkedIn: https://linkedin.com/in/cezart-powala-05a71b376",
       "📍 Location: Warsaw, Poland",
       "🕐 Timezone: CET (Central European Time)",
       "",

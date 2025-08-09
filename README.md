@@ -8,7 +8,7 @@ This project is configured to deploy automatically to GitHub Pages using GitHub 
 
 ### Prerequisites
 
-1. **Repository Setup**: This repository should be named `cezary.github.io` for user GitHub Pages
+1. **Repository Setup**: This repository should be named `dragon-fly210.github.io` for user GitHub Pages
 2. **GitHub Pages**: Enable GitHub Pages in your repository settings
 3. **Actions Permissions**: Ensure GitHub Actions have the necessary permissions
 
@@ -41,7 +41,7 @@ The project is configured to work with GitHub Pages automatically:
 
 - **Base Path**: No base path needed for user GitHub Pages sites
 - **SPA Routing**: Includes 404.html and routing configuration for single-page app support
-- **Domain**: Will be available at `https://cezary.github.io`
+- **Domain**: Will be available at `https://dragon-fly210.github.io`
 
 ### Local Development
 
@@ -66,7 +66,7 @@ npm run build:client
 ## 📁 Project Structure
 
 ```
-cezary.github.io/
+dragon-fly210.github.io/
 ├── src/
 │   ├── components/          # React components
 │   ├── pages/              # Page components
@@ -87,7 +87,7 @@ cezary.github.io/
 ## 🌐 GitHub Pages URL
 
 Once deployed, your portfolio will be available at:
-`https://cezary.github.io`
+`https://dragon-fly210.github.io`
 
 ## 📝 Notes
 

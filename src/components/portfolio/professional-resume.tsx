@@ -29,14 +29,14 @@ export function ProfessionalResume() {
     title: "Senior Software Engineer",
     email: "ch.bar0210@gmail.com",
     location: "Warsaw, Poland",
-    linkedin: "linkedin.com/in/cezart-powala-05a71b376",
+    linkedin: "https://linkedin.com/in/cezart-powala-05a71b376",
   };
 
   const experience = [
     {
       company: "Coral Team",
       role: "Senior Software Engineer",
-      period: "September 2022 - Present",
+      period: "September 2022 - June 2025",
       location: "Remote, Netherlands",
       achievements: [
         "Led end-to-end development of enterprise payment dashboard processing $10M+ monthly transactions",
@@ -101,21 +101,13 @@ export function ProfessionalResume() {
 
   const education = {
     degree: "Bachelor of Science in Computer Science",
-    institution: "Technical University",
+    institution: "Singapore Management University",
     year: "2015",
-    location: "Poland"
+    location: "Singapore"
   };
-
-  const certifications = [
-    "AWS Certified Solutions Architect",
-    "Microsoft Azure Fundamentals",
-    "Certified Kubernetes Administrator (CKA)"
-  ];
 
   const languages = [
     { language: "English", level: "Fluent" },
-    { language: "Polish", level: "Native" },
-    { language: "German", level: "Conversational" }
   ];
 
   return (
@@ -246,7 +238,7 @@ export function ProfessionalResume() {
         </div>
       </section>
 
-      {/* Education & Certifications */}
+      {/* Education */}
       <div className="grid md:grid-cols-2 gap-8 mb-8">
         {/* Education */}
         <section>
@@ -258,22 +250,6 @@ export function ProfessionalResume() {
             <h4 className="font-semibold text-gray-900">{education.degree}</h4>
             <p className="text-gray-600">{education.institution}</p>
             <p className="text-sm text-gray-500">{education.year} • {education.location}</p>
-          </div>
-        </section>
-
-        {/* Certifications */}
-        <section>
-          <h3 className="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
-            <Award className="w-5 h-5 text-blue-600" />
-            Certifications
-          </h3>
-          <div className="space-y-2">
-            {certifications.map((cert, index) => (
-              <div key={index} className="flex items-center gap-2 text-sm text-gray-700">
-                <span className="w-1.5 h-1.5 bg-blue-500 rounded-full" />
-                {cert}
-              </div>
-            ))}
           </div>
         </section>
       </div>
