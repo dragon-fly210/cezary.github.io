@@ -16,7 +16,6 @@ import {
   Cloud, 
   Shield, 
   Wrench,
-  Smartphone,
   Globe
 } from "lucide-react";
 

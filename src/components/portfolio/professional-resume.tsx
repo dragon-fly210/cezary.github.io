@@ -13,7 +13,6 @@ import {
   Mail, 
   MapPin, 
   Linkedin, 
-  Phone,
   Download,
   ExternalLink,
   Calendar,
@@ -30,8 +29,7 @@ export function ProfessionalResume() {
     title: "Senior Software Engineer",
     email: "ch.bar0210@gmail.com",
     location: "Warsaw, Poland",
-    linkedin: "linkedin.com/in/cezary-powala",
-    phone: "+48 XXX XXX XXX" // Replace with actual if desired
+    linkedin: "linkedin.com/in/cezart-powala-05a71b376",
   };
 
   const experience = [

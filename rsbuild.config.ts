@@ -20,6 +20,11 @@ export default defineConfig({
     },
     legalComments: "none",
   },
+  tools: {
+    htmlPlugin: {
+      template: "./index.html",
+    },
+  },
   dev: {
     watchFiles: {
       paths: ["./src/server"],
