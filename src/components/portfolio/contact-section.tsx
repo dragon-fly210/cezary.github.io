@@ -37,7 +37,7 @@ export function ContactSection() {
       value: "cezary-powala",
       description: "Professional networking",
       action: "Connect",
-      href: "https://linkedin.com/in/cezart-powala-05a71b376",
+      href: "https://www.linkedin.com/in/cezary-p-powala-48a42a37b/",
       color: "bg-blue-100 text-blue-600"
     },
     {

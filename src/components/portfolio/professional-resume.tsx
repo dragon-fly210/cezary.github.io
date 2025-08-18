@@ -29,7 +29,7 @@ export function ProfessionalResume() {
     title: "Senior Software Engineer",
     email: "ch.bar0210@gmail.com",
     location: "Warsaw, Poland",
-    linkedin: "https://linkedin.com/in/cezart-powala-05a71b376",
+    linkedin: "https://www.linkedin.com/in/cezary-p-powala-48a42a37b/",
   };
 
   const experience = [
